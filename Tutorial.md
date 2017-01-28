@@ -1,8 +1,6 @@
-# Tutorial
-
 Learn here how to track particles on a movie with CorrTrack.
 
-## Open a movie
+# Open a movie
 
 * Download this sample .raw/.rawm movie movie: Coming soon... Unzip it to a convenient folder.
 
@@ -12,7 +10,7 @@ Learn here how to track particles on a movie with CorrTrack.
 
 You can play the movie and change its play speed with the bottom controls. Intensity settings can be adjusted in View \ Intensity settings.
 
-## Set the tracking parameters
+# Set the tracking parameters
 
 The algorithm correlates a kernel image of a particle with the movie frames. The kernel is a .dat text file containing a 2d array of numbers.
 
@@ -28,7 +26,7 @@ The algorithm correlates a kernel image of a particle with the movie frames. The
 
 Two rectangles appear on the image. The blue rectangle shows the area in which the kernel will be correlated to the image. The red area indicates the pixels that will be used to calculate the correlation map. These areas will follow the particle during the analysis (although the program does not show this process). If the red rectangle goes out of the image boundaries, the analysis will stop with an error.
 
-## Test the parameters and analyze
+# Test the parameters and analyze
 
 * Click on File \ Test correlation. The image is updated to display in the blue area the correlation map calculated for the first frame. The black pixel in the correlation map shows the centre of the particle.
 
@@ -36,7 +34,7 @@ Two rectangles appear on the image. The blue rectangle shows the area in which t
 
 The position of the particle gets written in a .dat file with the same name as the movie. In this file, the positions are in pixels. The number of columns in this file depends on the number of particles being tracked (for multi-particle movies, you can click on several particles when setting the tracking parameters).
 
-## More on correlation kernels
+# More on correlation kernels
 
 You should construct kernel (.dat) files adapted to your particles and imaging conditions. A kernel should be a picture of an ideal particle minus the background intensity. It is simply represented as an array of floating numbers.
 
@@ -64,7 +62,7 @@ The colloid is centred at the "233" pixel. A kernel can be defined from the pixe
 
 * Kernel arrays can use floating-point numbers.
 
-## More on the correlation parameters
+# More on the correlation parameters
 
 The parameters of the Filter \ Filter window are the following:
 
