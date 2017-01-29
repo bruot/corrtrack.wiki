@@ -22,8 +22,14 @@ CorrTrack works on Windows 7, 10 and Debian Jessie (at least). It is expected to
 
 Binaries are only provided for Windows. For other systems, you should compile the [sources](https://github.com/bruot/corrtrack).
 
-**Latest release for Windows: [Download zip](https://www.bruot.org/corrtrack/releases/2.8/corrtrack_2_8_win_x64.zip)**
+**Latest release for Windows: [Download zip](https://www.bruot.org/hp/corrtrack/releases/2.8/corrtrack_2_8_win_x64.zip)**
 
 ## Resources
 
 Go to [Tutorial](https://github.com/bruot/corrtrack/wiki/Tutorial) to learn how to use CorrTrack.
+
+## Licence
+
+CorrTrack is released under the terms of the [GNU General Public Licence v3](https://www.gnu.org/licenses/gpl-3.0.txt).
+
+Feedback on and contributions to this project are welcome!
