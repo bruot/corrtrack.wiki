@@ -1,6 +1,6 @@
 # CorrTrack Project Home
 
-**CorrTrack is a scientific tool that allows to open movies and perform particle tracking.** It has an intuitive interface with clickable area on the image to select the initial tracking parameters. It is fast and can analyze movies of several gigabytes in a few seconds.
+**CorrTrack is a scientific tool to perform particle tracking on movies.** It has an intuitive interface with clickable area on the image to select the initial tracking parameters. It is fast and can analyze movies of several gigabytes in a few seconds.
 
 The algorithm uses a correlation kernel to find the center of the particles and implements subpixel resolution by fitting the correlation map between the images and the kernel to a 2d-parabola near the maximum correlation. It is well suited to track colloids in dilute regimes.
 
@@ -20,7 +20,7 @@ CorrTrack works on Windows 7, 10 and Debian Jessie (at least). It is expected to
 
 Binaries are only provided for Windows. For other systems, you should compile the [sources](https://github.com/bruot/corrtrack).
 
-Latest release for Windows: Coming soon...
+**Latest release for Windows: [Download zip](https://www.bruot.org/corrtrack/releases/2.8/corrtrack_2_8_win_x64.zip)**
 
 ## Resources
 
