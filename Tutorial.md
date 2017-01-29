@@ -2,11 +2,9 @@ Learn here how to track particles on a movie with CorrTrack.
 
 # Open a movie
 
-* Download this sample .raw/.rawm movie movie: Coming soon... Unzip it to a convenient folder.
-
 * Open `corrtrack.exe`.
 
-* Open the movie with File \ Open.
+* With File \ Open, load the sample movie "movie.rawm" in the "examples" folder.
 
 You can play the movie and change its play speed with the bottom controls. Intensity settings can be adjusted in View \ Intensity settings.
 
@@ -14,17 +12,15 @@ You can play the movie and change its play speed with the bottom controls. Inten
 
 The algorithm correlates a kernel image of a particle with the movie frames. The kernel is a .dat text file containing a 2d array of numbers.
 
-* Download the sample kernel: coming soon...
-
 * Go to Filter \ Filter.
 
-* Select the .dat file by clicking the "..." button.
+* Select the correlation filter "kernel.dat" in the "examples" folder by clicking the "..." button.
 
 * Keep the other parameters to their default values and click OK.
 
-* On the first frame of the movie, click on the particle you want to track. This is used by the algorithm as an guess of the initial position and does not need to be precise to the pixel.
+* On the first frame of the movie, click on the particle you want to track. This is used by the algorithm as a guess of the initial position and does not need to be precise to the pixel.
 
-Two rectangles appear on the image. The blue rectangle shows the area in which the kernel will be correlated to the image. The red area indicates the pixels that will be used to calculate the correlation map. These areas will follow the particle during the analysis (although the program does not show this process). If the red rectangle goes out of the image boundaries, the analysis will stop with an error.
+Two rectangles appear on the image. The blue rectangle shows the area in which the kernel will be correlated to the image. The red area indicates the pixels that will be used to calculate the correlation map. These areas will follow the particle during the analysis (although the program does not display this process). If the red rectangle goes out of the image boundaries, the analysis will stop with an error.
 
 # Test the parameters and analyze
 
@@ -67,5 +63,7 @@ The colloid is centred at the "233" pixel. A kernel can be defined from the pixe
 The parameters of the Filter \ Filter window are the following:
 
 * Width, Height: Size in pixels of the window in which the correlation map is calculated. To analyze a given frame, the algorithm recenters the window to the position calculated in the previous frame (or uses the clicked position for the first frame). Therefore, the size of this window does not need to cover the whole area of motion of the particle during the whole movie. It should be related to how much a particle moves between two frames.
+
+* Filter file: Array of tab-separated numbers as described above that represents the correlation kernel.
 
 * Fit radius: To calculate positions with a subpixel resolution, the algorithm fits the correlation map with a parabola. For the fit, it only uses the points within the "fit radius" from the pixel at which the correlation is maximal. This parameter should be kept small, as the correlation map can only be approximated to a parabola close the the maximum. Btu if you have very noisy images, you may consider increasing it.
