@@ -4,6 +4,8 @@
 
 The algorithm uses a correlation kernel to find the center of the particles and implements subpixel resolution by fitting the correlation map between the images and the kernel to a 2d-parabola near the maximum correlation. It is well suited to track colloids in dilute regimes.
 
+![CorrTrack window](https://www.bruot.org/hp/corrtrack/pics/corrtrack_window_300px.png)
+
 CorrTrack supports the following movie formats:
 
 * .raw/.rawm format from [xiFastMovie](https://github.com/bruot/xifastmovie/wiki), a tool to record fast movies with Ximea cameras
