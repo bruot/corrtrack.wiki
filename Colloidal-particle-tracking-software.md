@@ -12,6 +12,10 @@ CorrTrack supports the following movie formats:
   
 * .xiseq format from [Ximea](https://www.ximea.com/)
   
+* .cine format (version 1) from [Phantom](https://www.phantomhighspeed.com/)
+  
+* .pds format from [Pixelink](http://pixelink.com/)
+  
 * Folders of image files (image sequences) through the `folder2xiseq.py` script that converts such folders to .xiseq movies
   
 * Still image files in most common formats
