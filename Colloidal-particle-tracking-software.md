@@ -24,14 +24,7 @@ CorrTrack supports the following movie formats:
 
 CorrTrack works on Windows 7, 10 and Debian Jessie (at least). It is expected to be compatible with most other operating systems, including Mac.
 
-Binaries are only provided for Windows. For other systems, you should compile the [sources](https://github.com/bruot/corrtrack).
-
-**Latest release: [CorrTrack 2.11 for Windows x64 download](https://www.bruot.org/hp/corrtrack/releases/2.11/corrtrack_2_11_win_x64.zip) (35 MB) ([sig](https://www.bruot.org/hp/corrtrack/releases/2.11/corrtrack_2_11_win_x64.zip.asc))**
-
-Older releases:
-  * [CorrTrack 2.10 for Windows x64 download](https://www.bruot.org/hp/corrtrack/releases/2.10/corrtrack_2_10_win_x64.zip) (35 MB) ([sig](https://www.bruot.org/hp/corrtrack/releases/2.10/corrtrack_2_10_win_x64.zip.asc))
-  * [CorrTrack 2.9 for Windows x64 download](https://www.bruot.org/hp/corrtrack/releases/2.9/corrtrack_2_9_win_x64.zip) (8.2 MB) ([sig](https://www.bruot.org/hp/corrtrack/releases/2.9/corrtrack_2_9_win_x64.zip.asc))
-  * [CorrTrack 2.8 for Windows x64 download](https://www.bruot.org/hp/corrtrack/releases/2.8/corrtrack_2_8_win_x64.zip) (8.4 MB) ([sig](https://www.bruot.org/hp/corrtrack/releases/2.8/corrtrack_2_8_win_x64.zip.asc))
+See the [releases page](https://github.com/bruot/corrtrack/releases) for downloads. Binaries are only provided for Windows. For other systems, you should compile the sources yourself.
 
 ## Resources
 
